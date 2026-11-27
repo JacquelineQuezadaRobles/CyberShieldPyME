@@ -1,0 +1,10 @@
+Nombre del proyecto: CyberShield PyME — Plataforma de Auditoría de Vulnerabilidades
+
+Problemática:
+Las pequeñas y medianas empresas carecen de personal especializado para identificar y solucionar fallos de seguridad en sus redes y aplicaciones web, quedando expuestas a ciberataques.
+
+Objetivo:
+Centralizar la gestión de riesgos tecnológicos mediante escaneos automatizados y alertas tempranas en un lenguaje claro y preventivo.
+
+Descripción:
+Dashboard web que integra escaneos de vulnerabilidades y traduce hallazgos técnicos complejos en planes de acción accesibles para PyMEs sin equipo de ciberseguridad dedicado.
